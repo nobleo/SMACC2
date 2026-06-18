@@ -13,7 +13,7 @@
   <depend>cl_keyboard</depend>
   <depend>smacc2</depend>
 
-  <exec_depend>konsole</exec_depend>
+  <!-- <exec_depend>konsole</exec_depend> -->
 
   <export>
     <build_type>ament_cmake</build_type>

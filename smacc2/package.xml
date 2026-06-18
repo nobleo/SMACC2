@@ -13,18 +13,18 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
-  <build_depend>libboost-thread-dev</build_depend>
+  <build_depend>boost</build_depend>
 
-  <depend>liblttng-ust-dev</depend>
+  <!-- <depend>liblttng-ust-dev</depend> -->
   <depend>rcl</depend>
   <depend>rclcpp</depend>
   <depend>rclcpp_action</depend>
   <depend>smacc2_msgs</depend>
   <depend>tracetools</depend>
-  <depend>tracetools_trace</depend>
-  <depend>tracetools_launch</depend>
+  <!-- <depend>tracetools_trace</depend>
+  <depend>tracetools_launch</depend> -->
 
-  <exec_depend>libboost-thread</exec_depend>
+  <exec_depend>boost</exec_depend>
 
   <export>
     <build_type>ament_cmake</build_type>
