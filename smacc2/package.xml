@@ -15,16 +15,15 @@
 
   <build_depend>libboost-thread-dev</build_depend>
 
-  <!-- https://github.com/RoboStack/ros-jazzy/pull/230 -->
-  <!-- <depend>liblttng-ust-dev</depend> -->
+  <depend>liblttng-ust-dev</depend>
   <depend>rcl</depend>
   <depend>rclcpp</depend>
   <depend>rclcpp_action</depend>
   <depend>smacc2_msgs</depend>
   <depend>tracetools</depend>
   <depend>libboost-dev</depend>  <!-- boost/statechart -->
-  <!-- <depend>tracetools_trace</depend> -->
-  <!-- <depend>tracetools_launch</depend> -->
+  <depend>tracetools_trace</depend>
+  <depend>tracetools_launch</depend>
 
   <exec_depend>libboost-thread</exec_depend>
 
